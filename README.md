@@ -32,7 +32,7 @@
 
 | Project | What it is |
 | --- | --- |
-| [**Project-HxD**](https://github.com/SirShrooms/Project-HxD) | 🦀 Rust project: *add a one-line description here* |
+| [**Project-HxD**](https://github.com/SirShrooms/Project-HxD) ![Release](https://img.shields.io/github/v/release/SirShrooms/Project-HxD?style=flat-square&color=3fb950) | 🦀 HxD-style hex editor in Rust with PS3 EBOOT/PRX modding tools and RPCS3 patch.yml export |
 
 ### 📊 Stats
 
