@@ -48,7 +48,7 @@
 <details>
   <summary>🍄 Random things (click me)</summary>
 
-  - [Link to my pfp :)](PUT_YOUR_PFP_LINK_HERE)
+  - [Link to my pfp :)](https://www.deviantart.com/mateuscosme/art/Medusa-860352050)
   - Why am I here? Still figuring that out ;-;
 
 </details>
